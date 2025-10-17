@@ -1,0 +1,16 @@
+name: disposable_interface
+description: Common interface for disposable
+version: 1.0.0
+repository: https://github.com/vowdemon/disposable_interface
+
+environment:
+  sdk: ^3.0.0
+
+# Add regular dependencies here.
+dependencies:
+  path: ^1.0.0
+  meta: ^1.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
